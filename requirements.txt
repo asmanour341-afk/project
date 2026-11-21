@@ -5,3 +5,5 @@ pytesseract
 scikit-learn
 matplotlib
 seaborn
+arabic-reshaper
+python-bidi
