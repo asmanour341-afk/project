@@ -1,3 +1,4 @@
+datasets
 pandas
 numpy
 Pillow
@@ -7,3 +8,5 @@ matplotlib
 seaborn
 arabic-reshaper
 python-bidi
+torch 
+torchvision
