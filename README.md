@@ -23,12 +23,12 @@ The project benchmarks **Tesseract OCR** (pre-trained and fine-tuned via `tesstr
 
 ## 👥 Group Members
 
-| # | Name | Role | GitHub |
+| # | Name  | GitHub |
 |---|---|---|---|
-| 1 | Allama Manar Yasmine | *[Add Role]* | [GitHub Profile](https://github.com/allamamanar30-art) |
-| 2 | Chougui Asma | *[Add Role]* | [GitHub Profile](https://github.com/asmanour341-afk) |
-| 3 | Haniche Rayhana | *[Add Role]* | [GitHub Profile](https://github.com/username3) |
-| 4 | Zendaoui Djoumana | *[Add Role]* | [GitHub Profile](https://github.com/zendaouidjoumana) |
+| 1 | Allama Manar Yasmine |  [GitHub Profile](https://github.com/allamamanar30-art) |
+| 2 | Chougui Asma | [GitHub Profile](https://github.com/asmanour341-afk) |
+| 3 | Haniche Rayhana |  [GitHub Profile](https://github.com/username3) |
+| 4 | Zendaoui Djoumana | [GitHub Profile](https://github.com/zendaouidjoumana) |
 
 ---
 
