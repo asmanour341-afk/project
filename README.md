@@ -1,6 +1,6 @@
 # Adversarial Arabic CAPTCHA
 
-**Academic Project — University Ferhat Abbas of Setif (Faculty of Science, Department of Informatics)**  
+**Academic Project — University Ferhat Abbas of Setif (Faculty of Science, Department of Computer Sciences)**  
 *Academic Year: 2026–2027 | Supervised by: Prof. Abdelouahab Moussaoui*
 
 ---
@@ -27,7 +27,7 @@ The project benchmarks **Tesseract OCR** (pre-trained and fine-tuned via `tesstr
 |---|---|---|
 | 1 | Allama Manar Yasmine |  [GitHub Profile](https://github.com/allamamanar30-art) |
 | 2 | Chougui Asma | [GitHub Profile](https://github.com/asmanour341-afk) |
-| 3 | Haniche Rayhana |  [GitHub Profile](https://github.com/username3) |
+| 3 | Haniche Rayhana |  [GitHub Profile](https://github.com/hanicherayhana) |
 | 4 | Zendaoui Djoumana | [GitHub Profile](https://github.com/zendaouidjoumana) |
 
 ---
