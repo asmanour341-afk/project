@@ -24,7 +24,7 @@ The project benchmarks **Tesseract OCR** (pre-trained and fine-tuned via `tesstr
 ## 👥 Group Members
 
 | # | Name  | GitHub |
-|---|---|---|---|
+|---|---|---|
 | 1 | Allama Manar Yasmine |  [GitHub Profile](https://github.com/allamamanar30-art) |
 | 2 | Chougui Asma | [GitHub Profile](https://github.com/asmanour341-afk) |
 | 3 | Haniche Rayhana |  [GitHub Profile](https://github.com/username3) |
