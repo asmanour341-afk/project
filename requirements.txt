@@ -1,12 +1,23 @@
+# Deep Learning & Adversarial Attacks (CRNN, FGSM, VGG-19 AdaIN)
+torch
+torchvision
+tansorflow
+
+# Datasets & Data Processing
 datasets
 pandas
 numpy
-Pillow
-pytesseract
 scikit-learn
-matplotlib
-seaborn
+
+# Image Processing & Elastic Distortion
+Pillow
+scipy
+
+# Arabic Text Shaping & OCR
 arabic-reshaper
 python-bidi
-torch 
-torchvision
+pytesseract
+
+# Visualization & Evaluation Plots
+matplotlib
+seaborn
